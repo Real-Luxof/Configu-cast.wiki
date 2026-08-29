@@ -272,3 +272,8 @@ Any types not listed here have no attributes to see. In order of occurrence:
     - Does the icon for this status effect show outside of the inventory?
   - NUMBER: showParticles
     - Does this status effect make potion particles?
+## 5. Homoiconicity
+Keeping with the spirit of Hex Casting, Configu-cast's nearly-a-D.S.L. Math equation format has homoiconicity.  
+What does that mean? That means that operators are also data.  
+See: `2 random() < 0.5 ? + 1 : - 1 :`.  
+Yeah, that's right.
