@@ -1,1 +1,0 @@
-Welcome to the Configu-cast wiki! Here, my job is to teach you everything I can about its record-breaking number of THREE whole features within this wiki. If there's an issue within the mod or something (a footnote, an exception, an unintuitive edge-case) you'd like to see added to the wiki, use the issues tab.
