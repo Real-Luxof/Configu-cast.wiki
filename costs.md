@@ -30,15 +30,97 @@ Because NBT requires something to index!
 Strings can be defined like `"this"`.  
 To access a slice of a string, you may use square brackets! Square brackets can have entire equations nested within them. In the case of strings, they must return two terms! Like this: `"this"[1 3]` -> `"hi"`.
 ### Vector
-Vectors are-- you're a hexcaster, you know what these are.
-
+Vectors are-- you're a hexcaster, you know what these are. Moving on!
+### NBT
+NBT. You play Minecraft. You know what this is. This is a type that had to be added for things like the subsequent cost in Impulse.
+### Type
+Defined by putting the starting letters of any type said before between curly braces. `{num}`, `{n}`, `{stri}`, `{typ}`, etcetera all work.
 ## 2. Operators
 The operators supported by this interpreter, sorted in order of precedence, are:
-- ^ (exponentiation)
+- ** (exponentiation)
 - *, /, % (multiply, divide, modulo)
+  - indeed, * and / carry the same property they did in Hex Casting for vectors: dot product and cross product.
+  - Something of note for multiplying strings by numbers: fractional parts count. `"HI"*2.5` -> `"HIHIH"`.
 - +, - (add, sub)
 - <<, >> (bitsheft left, bitshift right)
   - these two need integer arguments on both sides!
 - <, > (less than, greater than)
 - <=, >= (less than or equal to, greater than or equal to)
-- instanceof (checks the type of a term in the equation: `{NUMBER}`, `{STRING}`, `{VEC}`, or `{NBT}`)
+- instanceof (verify that the lefthand term is the righthand type)
+- ==, != (equals, not-equals)
+- &, ^, | (bitwise AND, bitwise XOR, bitwise OR)
+  - these three need integer arguments on both sides!
+- &&, || (logical AND, logical OR)
+  - the normal stuff.
+- ?, : (Ternary, ternary colon)
+  - Ternary operator! This functions like Augur's Exaltation from Hex Casting. Depending on the term before this operator, it will either delete the second or the first arguments provided. See: `random() > 0.5 ? 5 : 10 :` (yes, `:`s are used twice to provide the ends of both arguments) is an equation that has a 50/50 chance of returning `5` or `10`.
+## 3. Functions
+There are a LOT of these guys.  
+In no particular order:
+- floor(number)
+- ceil(number)
+- round(number)
+- max(numbers: number...)
+  - given any amount of number arguments, returns the biggest one.
+- min(numbers: number...)
+  - given any amount of number arguments, returns the smallest one.
+- log(number: number, base: number)
+- sqrt(number)
+- abs(number)
+  - returns the absolute value of the given number.
+- signum(number)
+  - returns -1 if the given number was negative, 1 if it was positive, 0 if it was 0.
+- degrees(radians: number)
+  - converts radians to degrees.
+- radians(degrees: number)
+  - converts degrees to radians.
+- root(radicand: number, index: number)
+  - takes the `index` root of `radicand`.
+- sin(number)
+  - returns the Y coordinate of the point on the circumference of a unit circle, with the point's angle from the radius pointing right being the provided argument. It's the trigonometric function sine. [Have this website to learn what those do with a single glance.](https://www.advanced-ict.info/mathematics/trigonometry.html)
+- sinh(number)
+  - hyperbolic sine.
+- arcsin(number)
+  - inverse of `sin(number)`.
+- cos(number)
+  - returns the X coordinate of the point on the circumference of a unit circle whose angle from the radius pointing right being the provided argument. It's the trigonometric function cosine.
+- cosh(number)
+  - hyperbolic cosine.
+- arccos(number)
+  - inverse of `cos(number)`.
+- tan(number)
+  - [This diagram on Wikipedia explains these functions pretty well, you know.](https://en.wikipedia.org/wiki/Trigonometric_functions#/media/File:TrigFunctionDiagram.svg)
+- tanh(number)
+  - hyperbolic tangent.
+- arctan(number)
+  - inverse of `tan(number)`.
+- atan2(y: number, x: number)
+  - [Wikpedia article.](https://en.wikipedia.org/wiki/Atan2)
+- csc(number)
+  - cosecant.
+- csch(number)
+- arccsc(number)
+- sec(number)
+  - secant.
+- sech(number)
+- arcsec(number)
+- cot(number)
+  - cotangent.
+- coth(number)
+- arccot(number)
+- len(vector)
+  - returns the length of the provided vector. This is equal to `sqrt(vector.x**2 + vector.y**2 + vector.z**2)`.
+- lenSqr(vector)
+  - returns the length of the provided vector, squared. Oftentimes faster than `len` on a computer. Equal to `vector.x**2 + vector.y**2 + vector.z**2`.
+- axial(vector)
+  - This one's like Axial Purification from Hex Casting.
+- hadamard(vector, vector)
+  - Multiplies two vectors component-wise.
+- num(any)
+  - Turns the input into a number. Numbers become numbers, and strings... well, `"1234"` -> `1234`.
+- str(any)
+  - Turns the input into a string.
+- vec(number, number, number)
+  - Creates a vector out of the provided 3 numbers.
+- loop(initial, condition, step, mapper, accumulator)
+  - This one's gonna be hard to explain.
