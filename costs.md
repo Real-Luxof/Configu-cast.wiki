@@ -122,8 +122,8 @@ In no particular order:
   Turns the input into a string.
 - vec(number, number, number)
   Creates a vector out of the provided 3 numbers.
-- iota(nbt)
-  Turns the input NBT into an iota! Useable for the Ravenmind.
+- iota(nbt)  
+  Parses the input NBT into a real type by treating it as an iota and deserializing it! Useable for the Ravenmind.  
 - loop(initial, condition, step, mapper, accumulator)
   This one's gonna be hard to explain. In fact, I'm gonna have to sit down for this one.  
 Ah, better.  
