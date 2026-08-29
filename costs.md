@@ -116,8 +116,8 @@ In no particular order:
   This one's like Axial Purification from Hex Casting.
 - hadamard(vector, vector)  
   Multiplies two vectors component-wise.
-- num(any)  
-  Turns the input into a number. Numbers become numbers, and strings... well, `"1234"` -> `1234`.
+- num(string)  
+  Turns the input into a number. `"1234"` -> `1234`.
 - str(any)  
   Turns the input into a string.
 - vec(number, number, number)
