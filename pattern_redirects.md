@@ -25,4 +25,6 @@ Meanwhile, `start_dir` is which direction the pattern should start in. This is u
 - `sw` = South-west
 - `w` = West
 
-Something to note: If you map one action, say, Impulse, to the same pattern as another action, say, Ignite, then drawing that pattern will always only result in Impulse being triggered rather than Ignite.
+Something to note: If you map one action, say, Impulse, to the same pattern as another action, say, Ignite, then drawing that pattern will always only result in Impulse being triggered rather than Ignite.  
+
+As of Configu-cast 1.3.0, this feature also works with per-world patterns! Similar to normal pattern redirection the effects are supposed to be immediate as well, so there should be no need to create a new world, rejoin, or do anything beyond reloading your datapack if you make any changes.
